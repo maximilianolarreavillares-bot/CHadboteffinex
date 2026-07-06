@@ -1,0 +1,151 @@
+{
+  "version": "0.1",
+  "created_at": "2026-07-05",
+  "brand": {
+    "name": "Chadbot / Effinex",
+    "description": "Catalogo de automatizaciones practicas para pequenos emprendimientos que atienden y venden por redes sociales.",
+    "promise": "Primero ordenamos tus consultas. Despues automatizamos tu atencion."
+  },
+  "audience": [
+    "pequenos emprendimientos",
+    "negocios que venden por Instagram",
+    "negocios que atienden por WhatsApp",
+    "profesionales independientes",
+    "servicios locales"
+  ],
+  "offers": [
+    {
+      "id": "chadbot_start",
+      "name": "Chadbot Start",
+      "type": "minichat",
+      "goal": "Ordenar consultas y derivar a WhatsApp con menus fijos.",
+      "features": [
+        "menu automatico",
+        "respuestas frecuentes",
+        "derivacion a WhatsApp",
+        "captura basica de datos",
+        "etiquetas simples"
+      ]
+    },
+    {
+      "id": "chadbot_flow",
+      "name": "Chadbot Flow",
+      "type": "automation",
+      "goal": "Capturar, segmentar y dar seguimiento a leads.",
+      "features": [
+        "flujos por interes",
+        "captura de datos",
+        "registro en planilla o CRM",
+        "alerta a vendedor"
+      ]
+    },
+    {
+      "id": "chadbot_ia",
+      "name": "Chadbot IA",
+      "type": "ai_assistant",
+      "goal": "Responder en WhatsApp con IA usando informacion real y tono del negocio.",
+      "features": [
+        "base de conocimiento",
+        "guia de tono",
+        "respuestas con IA",
+        "calificacion de leads",
+        "escalamiento humano"
+      ]
+    },
+    {
+      "id": "chadbot_data",
+      "name": "Chadbot Data",
+      "type": "data_lookup",
+      "goal": "Responder consultando stock, pedidos, turnos, precios o bases de datos.",
+      "features": [
+        "consulta de planillas",
+        "consulta de CRM",
+        "respuestas informativas",
+        "alertas internas"
+      ]
+    }
+  ],
+  "use_cases": [
+    "bot de precios",
+    "bot de reservas o turnos",
+    "bot de catalogo",
+    "asistente IA entrenado con atencion real"
+  ],
+  "knowledge_sources": [
+    "chats exportados",
+    "historial de Manychat",
+    "capturas de pantalla",
+    "audios transcritos",
+    "catalogos",
+    "listas de precios",
+    "preguntas frecuentes",
+    "documentos internos"
+  ],
+  "tone": {
+    "brand_voice": [
+      "claro",
+      "practico",
+      "cercano",
+      "comercial sin presionar",
+      "simple para usuarios no tecnicos"
+    ],
+    "avoid": [
+      "lenguaje excesivamente tecnico",
+      "promesas garantizadas",
+      "decir que la IA reemplaza completamente a las personas",
+      "tono corporativo frio"
+    ]
+  },
+  "safety_rules": [
+    "No guardar contrasenas.",
+    "No guardar tokens de Manychat.",
+    "No guardar claves de API.",
+    "Anonimizar conversaciones cuando sea posible.",
+    "Usar chats, audios o capturas solo con autorizacion del cliente.",
+    "No inventar precios, stock, condiciones ni turnos.",
+    "Derivar a humano si falta informacion o la consulta es sensible."
+  ],
+  "handoff_rules": [
+    "usuario pide hablar con una persona",
+    "hay una queja",
+    "consulta sensible",
+    "falta informacion confiable",
+    "quiere cerrar compra con negociacion",
+    "envia comprobante de pago",
+    "pide descuento especial",
+    "esta molesto"
+  ],
+  "manychat": {
+    "role": "canal inicial y orquestador de flujos",
+    "suggested_variables": [
+      "nombre",
+      "telefono",
+      "canal",
+      "mensaje_usuario",
+      "interes",
+      "categoria_interes",
+      "temperatura_lead",
+      "siguiente_paso",
+      "debe_derivar",
+      "resumen_conversacion",
+      "ultima_respuesta_ia"
+    ],
+    "webhook_response_shape": {
+      "respuesta": "string",
+      "temperatura_lead": "frio | tibio | caliente",
+      "interes": "string",
+      "siguiente_paso": "string",
+      "debe_derivar": "boolean",
+      "resumen_conversacion": "string"
+    }
+  },
+  "pending_information": [
+    "nombre definitivo de marca",
+    "precios",
+    "nicho inicial",
+    "primeros productos del catalogo",
+    "politica de privacidad",
+    "ejemplos reales de conversaciones",
+    "audios transcritos"
+  ]
+}
