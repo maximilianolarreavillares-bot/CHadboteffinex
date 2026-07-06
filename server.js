@@ -107,7 +107,12 @@ async function buildAssistantReply(input) {
     return ruleBasedReply(input);
   }
 
-  return aiReply(input);
+  try {
+    return await aiReply(input);
+  } catch (error) {
+    console.error("AI reply failed, using rule-based fallback:", error.message);
+    return ruleBasedReply(input);
+  }
 }
 
 function ruleBasedReply(input) {
